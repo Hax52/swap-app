@@ -19,7 +19,7 @@ Windows 10/11. No install needed.
 > Swap App can only use what it sees on the screen. If something is on top of them, it
 > can't find your spare bottom or can't tell that the swap worked.
 
-![The Character window and the Inventory side by side with nothing on top of them. Outlined in yellow: both title bars, the inventory tabs, the spare bottom and the page numbers.](images/keep-windows-clear.jpg)
+![The Character window and the Inventory side by side with nothing on top of them. Outlined in yellow: both title bars, the inventory tabs, the spare bottom and the page numbers.](images/inventory-and-character.jpg)
 
 The app reads the parts outlined in yellow. Keep these off both windows:
 
