@@ -12,6 +12,21 @@ a new app, choose More info -> Run anyway. Say Yes to the administrator prompt
 
 Windows 10/11. No install needed.
 
+## Keep the Inventory and Character window clear
+
+> [!WARNING]
+> **Don't let anything cover your Inventory (I) or your Character window (U).**
+> Swap App can only use what it sees on the screen. If something is on top of them, it
+> can't find your spare bottom or can't tell that the swap worked.
+
+![The Character window and the Inventory side by side with nothing on top of them. Outlined in yellow: both title bars, the inventory tabs, the spare bottom and the page numbers.](images/keep-windows-clear.jpg)
+
+The app reads the parts outlined in yellow. Keep these off both windows:
+
+- chat, party and other game windows (also don't let the two windows overlap each other)
+- overlays: FPS counter, damage meter, Discord, recording tools
+- other programs, and the Swap App window itself
+
 ## How it works
 
 It only reads the screen and sends ordinary mouse and keyboard input. It never
