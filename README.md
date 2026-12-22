@@ -5,10 +5,14 @@ and swaps your two bottoms at 50% boss HP.
 
 ## Download
 
-Get `Swap App <version>.zip` from the Releases page, unzip it anywhere you can
-save files, and double-click `Swap App.exe`. If Windows shows a warning for
-a new app, choose More info -> Run anyway. Say Yes to the administrator prompt
-(needed to send clicks and keys to the game), then follow the Setup checklist.
+**[Download Swap App](https://github.com/Hax52/swap-app/releases/latest/download/Swap.App.zip)**
+(always the newest version). Or get `Swap.App.zip` from the
+[Releases page](https://github.com/Hax52/swap-app/releases/latest).
+
+Unzip it anywhere you can save files, and double-click `Swap App.exe`. If Windows
+shows a warning for a new app, choose More info -> Run anyway. Say Yes to the
+administrator prompt (needed to send clicks and keys to the game), then follow
+the Setup checklist.
 
 Windows 10/11. No install needed.
 
