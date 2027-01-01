@@ -36,6 +36,6 @@ The app reads the parts outlined in yellow. Keep these off both windows:
 It only reads the screen and sends ordinary mouse and keyboard input. It never
 reads or changes the game's memory and never touches the game files.
 
-From version 2.3 on, it asks you once if it may send mistake notes, to help fix bugs. If you say
-Yes, it sends a short text to its maker when a swap goes wrong. No pictures, names or chat.
-Without a Yes, nothing is sent.
+From version 2.3, it can also send me a short report when a swap goes wrong, so I can fix
+bugs faster. It asks you first, and there are no pictures, names or chat in it. Say no and
+nothing is sent.
